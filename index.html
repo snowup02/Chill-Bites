@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title>Chill Bites Website</title>
+</head>
+<body>
+    <section id="Home">
+        <nav class="navbar">
+            <div class="navdiv">
+                <div class="logo"><a href="#">Chill Bites</a></div>
+                    <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                    </div>
+                <ul>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#Products">Products</a></li>
+                    <li><a href="#Reselling">Reselling</a></li>
+                    <li><a href="#Contacts">Contact Us</a></li>
+
+                </ul>
+            </div>
+        </nav>
+       <a href="product.html"> <div class="header">
+
+        <div class="header-text-control">
+          <div class="texxtt">TAP TO ORDER △</div>
+          <div class="texxt">Welcome To Chill Bites. Your COMFORT FOOD!<br>
+                            Affordable delicacy with premium taste 
+        </div>
+        </div>
+
+       </div></a>
+    </section>
+
+
+
+    <section id="Products">
+        <h1 class="bs">BEST SELLERS</h1>
+        
+        <div class="carousel">
+        <div class="product-container">
+            <a href="product.html"><img src="images/oreocream.jpg" alt="oc" class="prod"></a>
+            <a href="product.html"><img src="images/mangocream.jpg" alt="mc" class="prod"></a>
+            <a href="product.html"><img src="images/yemacake.jpg" alt="yc" class="prod"></a>
+            <a href="product.html"><img src="images/dreamcake.jpg" alt="dc" class="prod"></a>
+            <a href="product.html"><img src="images/gb.jpg" alt="gb" class="prod"></a>
+        </div>
+                <div aria-hidden class="product-container">
+            <a href="product.html"><img src="images/oreocream.jpg" alt="oc" class="prod"></a>
+            <a href="product.html"><img src="images/mangocream.jpg" alt="mc" class="prod"></a>
+            <a href="product.html"><img src="images/yemacake.jpg" alt="yc" class="prod"></a>
+            <a href="product.html"><img src="images/dreamcake.jpg" alt="dc" class="prod"></a>
+            <a href="product.html"><img src="images/gb.jpg" alt="gb" class="prod"></a>
+        </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <section id="Reselling">
+      
+        <h1 class="Resell">PARTNERSHIP/RESELLING</h1>
+
+        <div class="apply">
+            <div id="earn"></div>
+            <a href="howtoresell.html"><div class="Click">Click Here > <span><button class="applying">Apply as Reseller</button></span></div></a>
+                </div>
+
+
+                <div class="pinagsama">
+                
+<div class="slider-container">
+  <div class="slider">
+    <input type="radio" name="slide" id="slide1" checked>
+    <input type="radio" name="slide" id="slide2">
+
+    <div class="slides">
+      <div class="slide">
+        <img src="images/chart.jpg" alt="chart">
+      </div>
+      <div class="slide">
+        <img src="images/pricelist.jpg" alt="pricelist">
+      </div>
+    </div>
+    <!-- Navigation arrows -->
+    <div class="arrows">
+      <label for="slide1" class="arrow left">‹</label>
+      <label for="slide2" class="arrow right">›</label>
+    </div>
+
+    <!-- Dots navigation (optional) -->
+    <div class="dots">
+      <label for="slide1"></label>
+      <label for="slide2"></label>
+    </div>
+  </div>
+</div>
+
+        <div class="salestalk">
+            <div class="t">
+                Extra income? Side hustle with minimal effort?
+                Good news! Be my reseller today -- Invite resellers, 
+                and enjoy steady commissions (Earn while you grow!).
+                Yes, you can earn while inviting other resellers! 
+                Help us to Satisfy never ending cravings. 
+                Partner with us! </div>
+            <div class="t">
+                 Why Partner With Us?
+  ✅Proven Success: Already supplying local schools & sari sari store with great feedback.
+  ✅High Demand: Everybody love them, and they sell fast!
+  ✅Affordable Pricing: Competitive price per piece with room for markup.
+  ✅Reliable Delivery: We deliver fresh stock regularly based on your schedule.
+  ✅Simple Process: Easy to order, consignment, and restock.
+            </div>
+
+        </div>
+</div>
+
+
+        
+
+
+
+
+<!-- Chat Icon (when closed) -->
+<div id="chat-icon" onclick="toggleChat()">
+  💬
+</div>
+
+<!-- Chat Window -->
+<div id="chatbox">
+  <div class="chat-header">
+    <span>Customer Service</span>
+    <button id="close-btn" onclick="toggleChat()">✖</button>
+  </div>
+
+  <div class="chat-body" id="chat-body">
+    <div class="message bot">Hello! How can I help you today?</div>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" id="userInput" placeholder="Type your message...">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+    <section id="Contacts">
+          <section class="contact">
+    <div id="contactsetup">
+
+      <div class="all-control">
+        <div class="1">
+      <h2 class="getin">Get In Touch!</h2>
+    <form action="https://formspree.io/f/mjkoawql" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  </div>
+
+        <div class="text-control">
+            <div class="visit">
+                VISIT OUR FACEBOOK PAGE AND <br>
+                CONNECT WITH US!
+            </div>
+            <a href="https://www.facebook.com/profile.php?id=61572284066803" target="_blank"><i class="fa-brands fa-facebook"> :Chill Bites</i></a>
+            <a href="https://www.tiktok.com/@chill.bites.ph?_t=ZS-90jTDr7wSFr&_r=1"><i class="fa-brands fa-tiktok"> :Chill bites ph </i></a>
+            <a href="https://mail.google.com/mail/u/2/#inbox"> <i class="fa-brands fa-google"> :chillbitesofficial@gmail.com</i></a>
+            <a href="https://web.telegram.org/a/#6569232902"> <i class="fa-brands fa-telegram"> :+639858026387</i></a>
+            <a href="https://www.google.com/search?gs_ssp=eJzj4tTP1TcwLM4zKTJg9JIqTsxTyMovTlVISc1RyM3PK0lVSCrNSUxOzAMA8VcM_Q&client=opera-gx&q=san+jose+del+monte+bulacan&sourceid=opera&ie=UTF-8&oe=UTF-8"><i class="fa-solid fa-location-dot"> :San Jose Del Monte Bulacan </i></a>
+        </div>
+    </div>
+    </div>
+    </section>
+
+
+
+
+  <footer>©2025 CHILL BITES. ALL RIGHTS RESERVED.</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+  const hamburger = document.querySelector(".hamburger");
+  const navLinks = document.querySelector("ul");
+
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+  });
+
+
+
+const chatbox = document.getElementById("chatbox");
+const chatIcon = document.getElementById("chat-icon");
+
+function toggleChat() {
+  const isVisible = chatbox.style.display === "flex";
+  if (isVisible) {
+    chatbox.style.display = "none";
+    chatIcon.style.display = "flex";
+  } else {
+    chatbox.style.display = "flex";
+    chatIcon.style.display = "none";
+  }
+}
+
+function sendMessage() {
+  const input = document.getElementById("userInput");
+  const body = document.getElementById("chat-body");
+
+  if (input.value.trim() === "") return;
+
+  const userMsg = document.createElement("div");
+  userMsg.classList.add("message", "user");
+  userMsg.textContent = input.value;
+  body.appendChild(userMsg);
+
+  // Auto bot reply
+  setTimeout(() => {
+    const botMsg = document.createElement("div");
+    botMsg.classList.add("message", "bot");
+    botMsg.textContent = "Thanks for reaching out! If you have concern pls visit our Facebook Official page: Chill Bites";
+    body.appendChild(botMsg);
+    body.scrollTop = body.scrollHeight;
+  }, 800);
+
+  input.value = "";
+  body.scrollTop = body.scrollHeight;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  const header = document.querySelector('.header');
+  const images = [
+    "images/Grahambar.png",
+    "images/chart.jpg",
+    "images/pricelist.jpg",
+  ];
+
+  let imgIndex = 0;
+
+  function switchImage() {
+    header.style.opacity = 0; // fade out
+
+    setTimeout(() => {
+      imgIndex = (imgIndex + 1) % images.length;
+      header.style.backgroundImage = `url(${images[imgIndex]})`;
+      header.style.opacity = 1; // fade in
+    }, 400); // wait for fade-out before switching
+  }
+
+  setInterval(switchImage, 4000); // change every 4s
+
+
+
+
+
+
+
+
+
+const text = `Earn money daily with minimal effort! Partner with us.`;
+
+  const typingText = document.getElementById("earn");
+  let index = 0;
+
+  function typeChar() {
+    if (index < text.length) {
+      typingText.innerHTML += text.charAt(index) === '\n' ? '<br>' : text.charAt(index);
+      index++;
+      setTimeout(typeChar, 40); // typing speed
+    } else {
+      // Pause a bit at the end before restarting
+      setTimeout(() => {
+        typingText.innerHTML = '';
+        index = 0;
+        typeChar(); // Restart typing
+      }, 2000); // 2-second pause before restarting
+    }
+  }
+
+  typeChar(); // Start typing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
